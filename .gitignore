@@ -1,0 +1,70 @@
+
+# ==========================================
+# CREDENCIAIS E CONFIGURAÇÕES PRIVADAS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+
+# ==========================================
+# ARQUIVOS TEMPORÁRIOS DO PYTHON
+# ==========================================
+
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ==========================================
+# AMBIENTES VIRTUAIS
+# ==========================================
+
+venv/
+.venv/
+env/
+
+# ==========================================
+# DADOS BRUTOS E PROCESSADOS
+# ==========================================
+
+data/raw/
+data/processed/
+
+# ==========================================
+# BACKUPS DO BANCO DE DADOS
+# ==========================================
+
+*.backup
+*.dump
+*.bak
+
+# =====================================================
+# POWER BI
+# =====================================================
+
+*.pbix
+*.pbit
+**/.pbi/
+
+# Dashboard autorizado para publicação
+!powerbi/ecommerce_intelligence.pbix
+
+# ==========================================
+# CONFIGURAÇÕES LOCAIS
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# ARQUIVOS TEMPORÁRIOS
+# ==========================================
+
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini
